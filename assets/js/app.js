@@ -46,6 +46,15 @@
 
   const STORE_KEY = 'shortsafe.v1';
 
+  const SAMPLE_HOOKS = [
+    '3 mistakes killing your reach',
+    'Stop doing this if you want 10K views',
+    'I tested 5 AI tools so you don’t have to',
+    'Nobody talks about this 3-second rule',
+    'Save this before your next upload'
+  ];
+  let sampleHookIdx = 0;
+
   const defaultState = () => ({
     platform: 'youtube',
     showUI: true,
@@ -88,6 +97,14 @@
         };
       });
     } catch (_) { /* fresh start */ }
+
+    const params = new URLSearchParams(window.location.search);
+    const paramPlatform = params.get('platform');
+    if (paramPlatform && PLATFORMS[paramPlatform]) {
+      state.platform = paramPlatform;
+    } else if (window.SHORTSAFE_DEFAULT_PLATFORM && PLATFORMS[window.SHORTSAFE_DEFAULT_PLATFORM]) {
+      state.platform = window.SHORTSAFE_DEFAULT_PLATFORM;
+    }
   }
 
   let saveTimer = 0;
@@ -1021,8 +1038,27 @@ Generated with ShortSafe — https://jwrkh0943-ctrl.github.io/shortsafe/`;
     bindDrag(hookBox, 'hookY');
     bindDrag(captionBox, 'captionY');
 
+    // Sample hook button
+    const sampleHookBtn = $('#sampleHookBtn');
+    if (sampleHookBtn) {
+      sampleHookBtn.addEventListener('click', () => {
+        sampleHookIdx = (sampleHookIdx + 1) % SAMPLE_HOOKS.length;
+        state.hook = SAMPLE_HOOKS[sampleHookIdx];
+        hookInput.value = state.hook;
+        $('#hookCount').textContent = `${state.hook.length}/80`;
+        layoutText();
+        measureAll();
+        saveState();
+        toast('Sample hook applied! Get 120 more in the kit.');
+      });
+    }
+
     // Export
-    $('#exportBtn').addEventListener('click', exportGuide);
+    $('#exportBtn').addEventListener('click', () => {
+      exportGuide();
+      const nudge = $('#exportNudge');
+      if (nudge) nudge.hidden = false;
+    });
     $('#copySpecs').addEventListener('click', copySpecs);
     $('#exportTint').addEventListener('change', (e) => {
       state.exportTint = e.target.checked;
