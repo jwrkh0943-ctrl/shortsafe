@@ -42,7 +42,7 @@
   };
 
   /* Replace with your Gumroad product URL once the kit is live. */
-  const KIT_URL = '';
+  const KIT_URL = 'https://7118239603124.gumroad.com/l/shortsafe-kit';
 
   const STORE_KEY = 'shortsafe.v1';
 
