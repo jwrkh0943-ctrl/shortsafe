@@ -285,6 +285,7 @@
             <label for="hookInput">Top hook <span class="val" id="hookCount">0/80</span></label>
             <input class="input" id="hookInput" type="text" maxlength="80" placeholder="e.g. 3 mistakes killing your reach" autocomplete="off">
             <div class="status" id="hookStatus"></div>
+            <div style="margin-top:6px"><button type="button" class="linkbtn" id="sampleHookBtn">Try a sample hook from the kit →</button></div>
           </div>
           <div class="field">
             <label for="captionInput">Bottom caption <span class="val" id="captionCount">0/200</span></label>
@@ -327,6 +328,14 @@
             <button class="btn btn-ghost" id="copySpecs">Copy specs</button>
             <button class="btn btn-ghost" id="resetAll">Reset tool</button>
           </div>
+          <div id="exportNudge" hidden style="margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(124,108,255,.12);border:1px solid rgba(124,108,255,.35);font-size:13px;line-height:1.45">
+            <div style="font-weight:700;color:#fff;margin-bottom:4px">Guide downloaded! Want faster Shorts?</div>
+            <div style="color:var(--muted);margin-bottom:8px">Grab 120 tested hooks + all 4 platform PNGs in one pack, or auto-cut long videos into Shorts.</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="btn btn-primary btn-sm" href="https://7118239603124.gumroad.com/l/shortsafe-kit" target="_blank" rel="noopener">Get $15 Kit →</a>
+              <a class="btn btn-ghost btn-sm" href="https://opus.pro/?via=kihyun" target="_blank" rel="noopener sponsored">Try OpusClip →</a>
+            </div>
+          </div>
         </div>
       </aside>
     </section>
@@ -360,23 +369,23 @@
     <!-- ============ AFFILIATE ============ -->
     <section class="aff-section" id="aff" aria-label="Creator tool recommendations">
       <div class="aff-head">
-        <h2>Creator tool recommendations</h2>
-        <p>Some links are affiliate links — they cost you nothing extra.</p>
+        <h2>Level up your next Short</h2>
+        <p>Tools that pair with this safe-zone check — affiliate links at no extra cost to you.</p>
       </div>
       <div class="aff-grid">
         <a class="aff" href="https://try.elevenlabs.io/t0wwjabuaaqx" target="_blank" rel="noopener sponsored" data-aff="elevenlabs">
           <span class="a-mark" style="background:linear-gradient(145deg,#1d2433,#0d1016);border:1px solid rgba(255,255,255,.14)">E</span>
-          <span class="a-body"><span class="a-name">ElevenLabs</span><span class="a-desc">AI voiceover in 30+ languages</span></span>
+          <span class="a-body"><span class="a-name">ElevenLabs</span><span class="a-desc">Add natural AI voiceover (up to 55% off annual)</span></span>
           <span class="a-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
         <a class="aff" href="https://vidiq.com/shortsafe" target="_blank" rel="noopener sponsored" data-aff="vidiq">
           <span class="a-mark" style="background:linear-gradient(145deg,#ff3d52,#a30f2a)">V</span>
-          <span class="a-body"><span class="a-name">vidIQ</span><span class="a-desc">Find why a Short underperformed</span></span>
+          <span class="a-body"><span class="a-name">vidIQ</span><span class="a-desc">Diagnose why a Short stalled under 1K views</span></span>
           <span class="a-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
         <a class="aff" href="https://opus.pro/?via=kihyun" target="_blank" rel="noopener sponsored" data-aff="opus">
           <span class="a-mark" style="background:linear-gradient(145deg,#5b6bff,#2a2f8f)">O</span>
-          <span class="a-body"><span class="a-name">OpusClip</span><span class="a-desc">Turn long videos into vertical clips</span></span>
+          <span class="a-body"><span class="a-name">OpusClip</span><span class="a-desc">Turn 1 long video into 10 Shorts automatically</span></span>
           <span class="a-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
       </div>
@@ -396,6 +405,7 @@
             <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>7-day content calendar</b> + hook-testing tracker</span></li>
           </ul>
           <div class="kit-price"><span class="p">$15</span><span class="was">$29</span><span class="tag">Launch price</span></div>
+          <p style="font-size:13px;color:var(--muted);margin:0 0 12px">Sample inside: <em style="color:#fff">“Stop doing [X] if you want [Result]”</em> · <em style="color:#fff">“I tested 5 [Tools] so you don't have to”</em></p>
           <div class="kit-cta">
             <a class="btn btn-primary" id="kitBtn" href="#kit" data-kit>Get the kit</a>
             <span class="note" id="kitNote">Instant download · lifetime updates</span>
@@ -528,10 +538,11 @@
         <a href="#how-it-works">How it works</a>
       </div>
       <div class="footer-col">
-        <h4>Resources</h4>
-        <a href="#kit">Production kit</a>
-        <a href="#faq">FAQ</a>
-        <a href="#safe-zones">Safe zone table</a>
+        <h4>Platform Guides</h4>
+        <a href="youtube-shorts-safe-zone.html">YouTube Shorts Safe Zone</a>
+        <a href="tiktok-safe-zone.html">TikTok Safe Zone</a>
+        <a href="instagram-reels-safe-zone.html">Instagram Reels Safe Zone</a>
+        <a href="capcut-safe-zone.html">CapCut Safe Zone Overlay</a>
       </div>
       <div class="footer-col">
         <h4>Legal</h4>
