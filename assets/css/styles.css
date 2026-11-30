@@ -1587,3 +1587,12 @@ table.specs tr:hover td { background: rgba(255, 255, 255, 0.02); }
   .stage-note { font-size: 9.5px; }
   .drag-hint { max-width: 55%; text-align: right; line-height: 1.3; }
 }
+
+/* --- site network: more free tools --- */
+.more-tools{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface-2);padding:16px 18px;margin-bottom:24px}
+.more-tools h4{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);margin:0 0 10px}
+.mt-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+.mt-links a{font-size:12.5px;color:var(--muted);text-decoration:none;padding:2px 0;border-bottom:1px solid transparent;display:inline-block}
+.mt-links a:hover{color:var(--text);border-bottom-color:var(--accent)}
+.mt-links .mt-kit{color:var(--accent);font-weight:700}
+.mt-links .mt-book{font-weight:700}
