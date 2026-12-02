@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — ShortSafe Chrome extension</title>
+<meta name="description" content="How ShortSafe handles your video, your text and cookies. Everything runs in your browser; nothing is uploaded.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/shortsafe/privacy-extension.html">
+<meta name="theme-color" content="#07080c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="./">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5 4.5 5.6v5.7c0 4.6 3.1 8.6 7.5 10.2 4.4-1.6 7.5-5.6 7.5-10.2V5.6L12 2.5Z" stroke="#5ef0a0" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.6 12.1l1.9 1.9 3.4-4" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      ShortSafe
+    </a>
+    <div class="header-cta"><a class="btn btn-primary btn-sm" href="./">Back to the tool</a></div>
+  </div>
+</header>
+<main class="wrap">
+  <article class="legal">
+    <h1>Privacy</h1>
+    <p class="updated">Last updated: 2 December 2026</p>
+
+    <h2>The short version</h2>
+    <p>ShortSafe runs entirely in your browser. The videos and images you open are never uploaded to us or to anyone else. There is no account, no analytics script and no server that receives your files.</p>
+
+    <h2>Your media</h2>
+    <p>When you choose a file, the browser reads it from your device with the File API and draws it into a canvas on your screen. The file stays in your browser's memory and is released when you remove it or close the tab. We do not receive, store, copy or analyse it.</p>
+
+    <h2>What is stored on your device</h2>
+    <p>To keep your settings between visits, the tool saves a small record in your browser's local storage: the selected platform, which overlays are visible, your hook and caption text, text size and the safe-zone margins you adjusted. This data never leaves your device and is not sent to us. Clearing site data in your browser removes it.</p>
+
+
+    <h2>The ShortSafe Chrome browser extension</h2>
+    <p>This page also covers the ShortSafe extension for Chrome (<em>ShortSafe: Shorts, Reels &amp; TikTok Safe Zone Overlay</em>, version 1.0.0). It behaves like the web tool: everything happens on your device, and nothing about you is collected or sent to us.</p>
+    <p><strong>What the extension reads.</strong> Only after you click its toolbar icon, and only on the tab you clicked it on, the extension reads the size and position of the video element on that page, plus its current playback time so the hook checker can follow along. Those values stay in the page's memory and disappear when the tab closes. The extension does not read page text, forms, messages, cookies or your signed-in account on any site.</p>
+    <p><strong>Permissions and what they are for.</strong> <code>activeTab</code> lets the extension act on the one tab you click the icon on, instead of asking for access to every website. <code>scripting</code> is how the translucent guide is drawn on that page. <code>storage</code> keeps your own preferences &mdash; the platform you last picked, the overlay opacity, whether the hook checker is on and where you dragged the guide &mdash; in the browser's local extension storage on your device. There are no host permissions, no background browsing and no content scripts waiting on pages.</p>
+    <p><strong>No remote code, no analytics.</strong> The extension's code is entirely inside the package it was installed from. It makes no network requests, contains no tracking or advertising SDK, and loads no remote fonts or scripts.</p>
+    <p><strong>Removing it.</strong> Uninstalling the extension deletes its local settings with it.</p>
+
+    <h2>Cookies and third parties</h2>
+    <ul>
+      <li><strong>Fonts:</strong> the page loads Inter and Space Grotesk from Google Fonts, which receives your IP address as part of serving the font files. You can block this request without breaking the tool.</li>
+      <li><strong>Affiliate links:</strong> recommendation cards link to third-party creator tools. If you click one, that site may set cookies under its own privacy policy, and we may earn a commission if you sign up. Nothing about you is sent to them unless you click and visit.</li>
+      <li><strong>Advertising:</strong> if advertising is enabled on this site in the future, ad partners may use cookies to serve and measure ads. This page will describe that before it happens.</li>
+    </ul>
+
+    <h2>Hosting</h2>
+    <p>The site is served as static files by GitHub Pages. GitHub receives standard technical request data (such as IP address and user agent) when your browser loads a page, as any web host does. See GitHub's privacy statement for details.</p>
+
+    <h2>Children</h2>
+    <p>ShortSafe is a production tool for creators and is not directed at children under 13.</p>
+
+    <h2>Changes and contact</h2>
+    <p>If this policy changes, the date above changes with it. Questions: open an issue at <a href="https://github.com/jwrkh0943-ctrl/shortsafe/issues" target="_blank" rel="noopener">github.com/jwrkh0943-ctrl/shortsafe</a>.</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-bottom" style="border-top:0;margin-top:0">
+    <span>© 2026 ShortSafe</span>
+    <span><a href="./">Tool</a> · <a href="terms.html">Terms</a></span>
+  </div>
+</footer>
+</body>
+</html>
