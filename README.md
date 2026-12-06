@@ -5,7 +5,7 @@ YouTube Shorts, TikTok, Instagram Reels and Naver Clip interfaces on a 9:16 vide
 or image, tests a hook and caption against the safe area, and exports a transparent
 1080×1920 PNG guide for CapCut / Premiere / DaVinci.
 
-Live: https://jwrkh0943-ctrl.github.io/shortsafe/
+Live: https://rulecalc.io/shortsafe/
 
 ---
 
@@ -58,7 +58,7 @@ tool and persists per platform in localStorage.
 
 ## Before going live (checklist)
 
-1. **Domain in meta tags** — search `jwrkh0943-ctrl.github.io/shortsafe` in
+1. **Domain in meta tags** — search `rulecalc.io/shortsafe` in
    `index.html`, `privacy.html`, `terms.html`, `sitemap.xml`, `robots.txt` and
    `assets/js/app.js`, then replace with the custom domain when one exists
    (canonical, OG, Twitter, JSON-LD, sitemap, spec copy).

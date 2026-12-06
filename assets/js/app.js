@@ -862,7 +862,7 @@
     return `${p.label} safe zone (1080×1920)
 Top ${s.top} px · Right ${s.right} px · Bottom ${s.bottom} px · Left ${s.left} px
 Safe area ${s.w} × ${s.h} px  (x ${s.x}–${s.x + s.w}, y ${s.y}–${s.y + s.h})
-Generated with ShortSafe — https://jwrkh0943-ctrl.github.io/shortsafe/`;
+Generated with ShortSafe — https://rulecalc.io/shortsafe/`;
   }
 
   async function copySpecs() {
