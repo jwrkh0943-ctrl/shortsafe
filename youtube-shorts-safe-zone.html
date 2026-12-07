@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google-adsense-account" content="ca-pub-2935953160873995">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2935953160873995" crossorigin="anonymous"></script>
-<title>YouTube Shorts Safe Zone Checker & 1080×1920 PNG Template (2026) — ShortSafe</title>
-<meta name="description" content="Free YouTube Shorts safe-zone previewer (288px top, 672px bottom, 192px right, 48px left). Test your hook over the real Shorts UI and export a transparent PNG guide.">
+<title>YouTube Shorts Safe Zone: 288 / 672 px Bands and Overlay PNG (2026)</title>
+<meta name="description" content="The Shorts player covers 288 px at the top, 672 px at the bottom and 192 px on the right of a 1080×1920 frame. Preview your own Short against those three bands and export a transparent PNG guide.">
 <link rel="canonical" href="https://rulecalc.io/shortsafe/youtube-shorts-safe-zone.html">
 <meta name="theme-color" content="#07080c">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -14,16 +14,16 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ShortSafe">
-<meta property="og:title" content="ShortSafe — See exactly what the app cuts">
-<meta property="og:description" content="Preview YouTube Shorts, TikTok, Reels and Naver Clip UI on your own vertical video. Test your hook, keep captions readable, export a 1080×1920 transparent safe-zone PNG. Free, nothing uploaded.">
+<meta property="og:title" content="YouTube Shorts safe zone: the three bands over your video">
+<meta property="og:description" content="288 px top, 672 px bottom, 192 px right. Check the hook, the title and the Subscribe pill against the real feed layout before you upload.">
 <meta property="og:url" content="https://rulecalc.io/shortsafe/youtube-shorts-safe-zone.html">
 <meta property="og:image" content="https://rulecalc.io/shortsafe/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ShortSafe safe zone previewer for vertical video">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ShortSafe — Safe Zone &amp; Hook Previewer">
-<meta name="twitter:description" content="Check what YouTube Shorts, TikTok, Reels and Naver Clip cover on your vertical video. Export a free 1080×1920 safe-zone PNG.">
+<meta name="twitter:title" content="YouTube Shorts safe zone (288/672 px)">
+<meta name="twitter:description" content="Preview your Short against the Shorts feed layout and export a free 1080×1920 safe-zone PNG.">
 <meta name="twitter:image" content="https://rulecalc.io/shortsafe/assets/og-image.png">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -42,64 +42,54 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "@id": "https://rulecalc.io/shortsafe/#app",
+      "@id": "https://rulecalc.io/shortsafe/youtube-shorts-safe-zone.html#app",
+      "url": "https://rulecalc.io/shortsafe/youtube-shorts-safe-zone.html",
       "name": "ShortSafe",
-      "url": "https://rulecalc.io/shortsafe/",
+      "description": "Shorts-layout previewer for a 1080×1920 video: 288 px top, 672 px bottom, 48 px left and 192 px right, with a hook fit test and a transparent PNG guide for editors.",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Any (browser)",
       "browserRequirements": "Requires JavaScript and HTML5 canvas",
-      "description": "Free in-browser safe-zone and hook previewer for YouTube Shorts, TikTok, Instagram Reels and Naver Clip. Exports a 1080×1920 transparent safe-zone PNG.",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "featureList": [
-        "Platform UI overlay for Shorts, TikTok, Reels and Naver Clip",
-        "Safe and danger zone guides with pixel margins",
-        "Hook and caption live fit tester",
-        "1080×1920 transparent PNG export"
-      ]
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://rulecalc.io/shortsafe/#faq",
+      "@id": "https://rulecalc.io/shortsafe/youtube-shorts-safe-zone.html#faq",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "What is the safe zone on YouTube Shorts?",
-          "acceptedAnswer": { "@type": "Answer", "text": "On a 1080×1920 frame, YouTube Shorts leaves 288 px at the top, 672 px at the bottom, 48 px on the left and 192 px on the right. That leaves a clear box of 840×960 px from x 48 to 888 and y 288 to 1248. Those margins come from Google's published vertical ad guidance and are conservative for organic uploads." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a 1080×1920 frame ShortSafe keeps the top 288 px, the bottom 672 px, the left 48 px and the right 192 px clear. That leaves a usable box of 840×960 px from x 48 to 888 and y 288 to 1248. The numbers are the 9:16 ad margins YouTube publishes to advertisers, which are deliberately conservative for organic uploads."
+          }
         },
         {
           "@type": "Question",
-          "name": "Are these margins the same for normal posts?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The published numbers are for ads. Organic posts use the same interface layers, and the ad margins are the conservative choice, so a video that clears them is safe on both. Interfaces shift between versions, which is why ShortSafe lets you fine-tune each margin." }
+          "name": "Is the safe zone different for Shorts over 60 seconds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The frame does not change. A vertical or square video up to three minutes is still a Short, and it carries the same three bands. What changes is that longer Shorts invite scrubbing, and while someone drags the progress bar the chrome shifts slightly, so keep important text inside the middle of the box rather than against its edges."
+          }
         },
         {
           "@type": "Question",
-          "name": "What size should I export my vertical video at?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Export at 1080×1920 (9:16). For a 1440×2560 master, multiply every margin by 1.333: Shorts becomes 384 top, 896 bottom, 64 left and 256 right. The safe box is a fixed proportion of the frame, so it scales with the video." }
+          "name": "Why does my text look fine in YouTube Studio but get covered in the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Studio shows the frame without the player. The Shorts feed draws the search bar, the handle row, the title, the Subscribe pill and the button column on top of the video, so a layout that is perfectly centred in Studio can be half hidden in the app."
+          }
         },
         {
           "@type": "Question",
-          "name": "How do I use the exported PNG in CapCut or Premiere?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Download the 1080×1920 PNG, place it on a track above your video, stretch it to fill the frame and keep editing underneath. Delete or hide the guide track before you export the final video, otherwise the guide is burned in." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does ShortSafe upload my video anywhere?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Files are opened with the browser's File API and drawn to a local canvas. Nothing is uploaded, nothing is stored on a server, and closing the tab clears the media from memory. Your hook and caption text is saved only in your own browser." }
-        },
-        {
-          "@type": "Question",
-          "name": "Why doesn't Naver Clip have an official spec?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Naver does not publish 9:16 safe-zone margins the way Google and Meta do. ShortSafe uses a conservative guide measured from the Clip player (240 top, 600 bottom, 80 left, 180 right) and you can adjust every margin until it matches what you see on your device." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is ShortSafe really free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The tool runs entirely in your browser, so there is no server cost to pass on. Some links to creator tools are affiliate links, which may earn a small commission at no extra cost to you." }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use ShortSafe for client work?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Use it on as many videos and client projects as you like. The exported guides are yours to keep, and there is no per-video limit." }
+          "name": "Where should the Subscribe reminder or end card go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Above y 1248 and left of x 888. The bottom 672 px is where the Subscribe pill, the sound line and the progress bar live, and the right 192 px is the button column, so an end card placed there is covered on every device. The middle band from about y 700 to y 1150 is the roomiest place for a closing line."
+          }
         }
       ]
     }
@@ -136,24 +126,24 @@
   <div class="wrap">
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <span class="eyebrow"><span class="dot"></span>Free safe-zone checker · no upload</span>
-        <h1 id="hero-title">YouTube Shorts <span class="grad">Safe Zone Checker.</span></h1>
-<div class="rc-local-badge" role="note" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;max-width:100%;margin:12px 0 0;padding:7px 13px;border:1px solid rgba(128,128,128,.35);border-radius:14px;background:rgba(128,128,128,.10);color:inherit;font-size:12.5px;line-height:1.5;font-weight:600;letter-spacing:.005em;white-space:normal">🔒 100% client-side · No sign-up · Your numbers stay in this browser</div>
+        <span class="eyebrow"><span class="dot"></span>Shorts player · 288 / 672 / 192 px</span>
+        <h1 id="hero-title">Your Short is not cut at the edge. It is covered in <span class="grad">three bands.</span></h1>
+<div class="rc-local-badge" role="note" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;max-width:100%;margin:12px 0 0;padding:7px 13px;border:1px solid rgba(128,128,128,.35);border-radius:14px;background:rgba(128,128,128,.10);color:inherit;font-size:12.5px;line-height:1.5;font-weight:600;letter-spacing:.005em;white-space:normal">🔒 100% client-side · No sign-up · Your video stays in this browser</div>
 
-        <p>Preview the exact <strong>YouTube Shorts (288/672/192/48 px)</strong> interface over your 9:16 video. Keep your hook and captions clear of the title, search bar and like rail — free, no upload.</p>
+        <p>The Shorts feed plays a 1080×1920 video full-bleed and then lays the player on top: a search bar and camera shortcut at the top, the handle, title and Subscribe pill at the bottom, like and comment buttons down the right. ShortSafe draws all three over your own clip, so a hook that ends at y 270 shows up before a viewer ever sees it.</p>
         <div class="hero-badges">
-          <span class="badge"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Official ad margins</span>
-          <span class="badge"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>1080×1920 PNG export</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>840 × 960 clear box</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ad margins, conservative</span>
           <span class="badge"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>No sign-up</span>
         </div>
       </div>
       <div class="hero-stat" aria-hidden="true">
-        <div class="num">4</div>
-        <div class="lbl">platforms, one frame</div>
+        <div class="num">840×960</div>
+        <div class="lbl">left clear at 1080p</div>
       </div>
     </section>
 
-    <!-- ============ TOOL ============ -->
+        <!-- ============ TOOL ============ -->
     <section class="workspace" id="tool" aria-label="Safe zone previewer">
 
       <div class="tool">
@@ -348,30 +338,30 @@
     <!-- ============ FEATURES ============ -->
     <section class="section" id="how-it-works" aria-labelledby="how-title">
       <div class="section-head">
-        <div class="section-eyebrow">Why it works</div>
-        <h2 id="how-title">Built on the numbers, not on a guess.</h2>
-        <p>Most “safe zone” templates are traced from one phone. ShortSafe starts from the margins Google, Meta and TikTok publish for 9:16, then lets you check them against your own edit.</p>
+        <div class="section-eyebrow">Why Shorts needs its own check</div>
+        <h2 id="how-title">The feed is not the watch page, and that is where the text goes.</h2>
+        <p>A Short looks generous on its watch page, where the title sits outside the frame. In the feed the same video carries the interface inside it, and the interface is what eats your caption.</p>
       </div>
       <div class="feature-grid">
         <article class="feature">
+          <div class="f-ico"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="14" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 9.5v5l4.5-2.5-4.5-2.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+          <h3>Feed chrome, not player chrome</h3>
+          <p>Search, the Shorts label, the handle row and the Subscribe pill are drawn on the frame itself. The overlay follows the feed layout, because that is where the views are.</p>
+        </article>
+        <article class="feature">
           <div class="f-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg></div>
-          <h3>Pixel margins, four platforms</h3>
-          <p>Shorts 288/672/192/48, TikTok 240/660/120/120, Reels 269/672/65/65 — printed on the frame and editable when a platform shifts its UI.</p>
+          <h3>Hook measured against 288 px</h3>
+          <p>Type the first line and the tool prints how many pixels it spills past the top band, instead of leaving you to eyeball it on a phone.</p>
         </article>
         <article class="feature">
-          <div class="f-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h10M4 18h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16.5 16.5 19 19l3-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h3>Hook &amp; caption stress test</h3>
-          <p>Type the first line viewers see. ShortSafe measures it against the safe box and tells you the exact pixels it spills — before you upload.</p>
-        </article>
-        <article class="feature">
-          <div class="f-ico"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M8 3.5v17M3.5 8h17" stroke="currentColor" stroke-width="1.7" stroke-dasharray="3 3"/></svg></div>
-          <h3>One-click editor guide</h3>
-          <p>Export a transparent 1080×1920 PNG with the safe box, corner marks and margin labels, then work on top of it in any editor.</p>
+          <div class="f-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L8 8m4-4 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 15v3.5A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>A guide your editor can hold</h3>
+          <p>Export the Shorts box as a transparent 1080×1920 PNG, drop it on an overlay track, and keep every caption inside it until the final render.</p>
         </article>
       </div>
     </section>
 
-    <!-- ============ AFFILIATE ============ -->
+        <!-- ============ AFFILIATE ============ -->
     <section class="aff-section" id="aff" aria-label="Creator tool recommendations">
       <div class="aff-head">
         <h2>Level up your next Short</h2>
@@ -430,94 +420,97 @@
     <section class="section" id="safe-zones" aria-labelledby="sz-title">
       <div class="content-grid">
         <div class="prose">
-          <div class="section-eyebrow">The numbers</div>
-          <h2 id="sz-title" style="font-family:var(--display);font-size:clamp(24px,3vw,34px);letter-spacing:-.035em;line-height:1.1;margin:0 0 14px">What is the safe zone on Shorts, Reels and TikTok?</h2>
-          <p>A safe zone is the part of a vertical video that no app interface covers. Every short-form player draws the same three layers on top of your frame: a tab or title bar at the top, a column of action buttons on the right, and the account name, caption, sound and navigation along the bottom. Text or product detail placed there is hidden on every phone, even though it looked fine in your editor.</p>
-          <p>On a <code>1080×1920</code> frame, the published 9:16 margins give you these clear boxes:</p>
+          <div class="section-eyebrow">The Shorts layout</div>
+          <h2 id="sz-title" style="font-family:var(--display);font-size:clamp(24px,3vw,34px);letter-spacing:-.035em;line-height:1.1;margin:0 0 14px">Where the Shorts player covers your frame</h2>
+
+          <p>YouTube publishes the rule that makes a video a Short — square or vertical, three minutes or less — and it publishes the margins it gives advertisers for 9:16. It does not publish pixel margins for the organic player. The numbers this checker draws are those ad margins, which are the conservative set most creator guides settle on: 288 px at the top, 672 px at the bottom, 192 px on the right and 48 px on the left of a 1080×1920 frame.</p>
 
           <div class="table-wrap">
             <table class="specs">
               <thead>
-                <tr><th>Platform</th><th>Top</th><th>Bottom</th><th>Left</th><th>Right</th><th>Safe box</th></tr>
+                <tr><th>Band</th><th>Covered</th><th>What sits inside it</th></tr>
               </thead>
               <tbody>
-                <tr><td>YouTube Shorts</td><td>288 px</td><td>672 px</td><td>48 px</td><td>192 px</td><td>840 × 960</td></tr>
-                <tr><td>TikTok</td><td>240 px</td><td>660 px</td><td>120 px</td><td>120 px</td><td>840 × 1020</td></tr>
-                <tr><td>Instagram Reels</td><td>269 px</td><td>672 px</td><td>65 px</td><td>65 px</td><td>950 × 979</td></tr>
-                <tr><td>Naver Clip <span style="color:var(--muted-2);font-weight:400">(guide)</span></td><td>240 px</td><td>600 px</td><td>80 px</td><td>180 px</td><td>820 × 1080</td></tr>
-                <tr><td>All four</td><td>288 px</td><td>672 px</td><td>120 px</td><td>192 px</td><td>768 × 960</td></tr>
+                <tr><td>Top</td><td>288 px</td><td>Search icon, camera shortcut, the Shorts label on some builds, and the status area phones draw over the app</td></tr>
+                <tr><td>Bottom</td><td>672 px</td><td>@handle, title and caption, Subscribe pill, sound line, progress bar, the app's own navigation</td></tr>
+                <tr><td>Right</td><td>192 px</td><td>Like, dislike, comments, share, remix — a column of circles that overlaps the video</td></tr>
+                <tr><td>Left</td><td>48 px</td><td>Edge shading and the swipe-back gesture strip</td></tr>
+                <tr><td>Clear box</td><td>840 × 960</td><td>From x 48 to 888 and y 288 to 1248 — the only part of the frame every viewer sees unobstructed</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="table-note">Margins are the values Google, Meta and TikTok publish for 9:16 ads, cross-checked in November 2026. Organic posts use the same interface layers, so these margins are the conservative choice. Naver has no published spec; that row is measured from the Clip player and is editable in the tool.</p>
+          <p class="table-note">Heights are for a 1080×1920 master. For a 1440×2560 edit multiply every side by 1.333: Shorts becomes 384 top, 896 bottom, 64 left, 256 right, and the box scales to 1120×1280. The proportions hold, so a layout that clears the box at one size clears it at every size.</p>
 
-          <h3>Why the bottom margin is so large</h3>
-          <p>The bottom is where captions grow. A one-line caption and a four-line caption push the same interface up and down, and the audio ticker plus the navigation bar sit underneath. TikTok's own anchored-ad files grow the bottom margin from about 812 px to 1,014 px as the caption gets longer. Keeping your key content above the line means you never have to re-cut a video because someone wrote a longer caption.</p>
+          <h3>Why the bottom band is the one that bites</h3>
+          <p>The bottom 672 px holds four things that stack on each other: the handle, the title, the Subscribe pill and the sound line. On an unsubscribed viewer the pill appears exactly where most creators put a call to action, and the title field accepts up to 100 characters, which is more than enough to wrap to two lines on a narrow phone. Add the progress bar and the app navigation underneath and the visible floor of your Short sits around y 1248 — a long way above the bottom of the file you exported.</p>
 
-          <h3>Hooks that survive the interface</h3>
+          <h3>Three placements that look right and are not</h3>
           <ul>
-            <li><strong>Keep the first line above 288 px.</strong> The top bar, search icon and title sit there on almost every platform.</li>
-            <li><strong>Stay inside 840 px of width on Shorts.</strong> The action rail takes the right 192 px, and a wide hook will slide under it.</li>
-            <li><strong>Put the payoff, not the setup, in the safe box.</strong> Faces and products can live under the UI; the words that make people stop should not.</li>
-            <li><strong>Test at 100% and 130% text size.</strong> Larger system fonts on a phone can push a two-line caption into the danger zone.</li>
+            <li><strong>Text centred at y 960.</strong> That is the middle of the frame, not the middle of the visible area. On Shorts the visible area runs from 288 to 1248, so its true centre is y 768.</li>
+            <li><strong>A logo in the top-left corner.</strong> Anything above y 288 sits under the search bar, and the corner is the first place a phone's status icons land.</li>
+            <li><strong>A right-aligned caption.</strong> The button column takes the right 192 px — nearly a fifth of the frame width — so right-aligned text either slides under the circles or stops short and looks off-centre.</li>
           </ul>
 
-          <h3>How to use the exported PNG</h3>
-          <p>Download the guide, then in CapCut, Premiere Pro, DaVinci Resolve or Final Cut place it on a track above your footage at 1080×1920. Lower the opacity if it hides too much, and keep editing underneath. Hide or delete the guide track before the final export — otherwise the green and red lines are burned into your video.</p>
+          <h3>Where a hook survives on Shorts</h3>
+          <p>Put the sentence that has to be read between y 300 and y 500, inside x 48 to 888. That band is high enough to clear the handle row, low enough to be under the search bar, and clear of the button column. If you want the hook to survive a cross-post as well, keep it inside the all-platform box: from x 120 to 888 and y 288 to 1248, which is where Shorts, TikTok and Reels all agree.</p>
+
+          <h3>What three-minute Shorts changed</h3>
+          <p>Since 15 October 2024 a vertical or square video up to three minutes counts as a Short, so the length limit is no longer the design constraint — the frame is. A three-minute Short still gets the same three bands, and while a viewer scrubs, the progress bar grows and the chrome shifts up a little. The practical effect is that short videos keep their text in one fixed position and long ones need the middle band: from roughly y 500 to y 1100 you have room for a two-line caption that never meets a control.</p>
+
+          <h3>Two Shorts layouts, not one</h3>
+          <p>The same file is drawn differently depending on where it is watched. In the feed it fills the screen, the title sits under the handle, and there is no comment panel until you open one. On the watch page the video takes the top of the screen with the title, view count and channel row beneath it, and the comments open in a sheet that covers the lower half. Neither layout is wrong, but the feed is where a Short is recommended, so the feed bands are the ones to design against. If you publish a Short that is also meant to be watched from a channel page, check the first two seconds at both sizes: the words that fit in the feed have more room on the watch page, never less.</p>
+
+          <h3>Checking a Short in under a minute</h3>
+          <ul>
+            <li>Drop the export into the preview and leave the Shorts tab selected.</li>
+            <li>Type your real title into the hook field and read the status line underneath: it either fits inside the 840 × 960 px safe area or tells you how many pixels it is past the top bar, the bottom band or the action rail.</li>
+            <li>Scrub to the frame with the most text, not the first frame — the last three seconds are usually the crowded ones.</li>
+            <li>Play it on a phone in the feed at your normal holding distance before you publish.</li>
+          </ul>
+
+          <h3>Publishing to Shorts and somewhere else</h3>
+          <p>If the same file goes to TikTok or Reels, check those bands too: <a href="tiktok-safe-zone.html">TikTok takes 120 px off each side</a> rather than 48 on the left and 192 on the right, and <a href="instagram-reels-safe-zone.html">Reels crops the frame again to 4:5</a> in the feed. The <a href="./">platform comparison</a> lists all four side by side, and the <a href="capcut-safe-zone.html">CapCut guide</a> covers where to put the guide PNG on a timeline.</p>
+        
         </div>
 
         <aside class="side-card">
-          <h3>Quick checks</h3>
+
+          <h3>Shorts in four steps</h3>
           <ol>
-            <li>Drop your edit into the preview.</li>
-            <li>Switch between the four platforms.</li>
-            <li>Type your hook — does it stay green?</li>
-            <li>Export the PNG for your editor.</li>
+            <li>Drop the vertical export in.</li>
+            <li>Keep the Shorts tab selected.</li>
+            <li>Type the hook — does it stay inside 288–1248?</li>
+            <li>Export the 1080×1920 PNG for the edit.</li>
           </ol>
-          <a class="btn btn-primary" href="#tool">Open the tool</a>
-          <p class="hintline" style="margin-top:12px">No account, no upload. Your video never leaves this browser.</p>
+          <a class="btn btn-primary" href="#tool">Check my Short</a>
+          <p class="hintline" style="margin-top:12px">Nothing is uploaded. The video is drawn on a local canvas and forgotten when you close the tab.</p>
+        
         </aside>
       </div>
     </section>
 
-    <!-- ============ FAQ ============ -->
+        <!-- ============ FAQ ============ -->
     <section class="section" id="faq" aria-labelledby="faq-title">
       <div class="section-head">
         <div class="section-eyebrow">FAQ</div>
-        <h2 id="faq-title">Safe zone questions, answered.</h2>
+        <h2 id="faq-title">Shorts safe-zone questions.</h2>
       </div>
       <div class="faq">
         <details open>
           <summary>What is the safe zone on YouTube Shorts?</summary>
-          <div class="faq-a"><p>On a 1080×1920 frame, YouTube Shorts leaves 288 px at the top, 672 px at the bottom, 48 px on the left and 192 px on the right. That leaves a clear box of 840×960 px from x 48 to 888 and y 288 to 1248. Those margins come from Google's published vertical ad guidance and are conservative for organic uploads.</p></div>
+          <div class="faq-a"><p>On a 1080×1920 frame ShortSafe keeps the top 288 px, the bottom 672 px, the left 48 px and the right 192 px clear. That leaves a usable box of 840×960 px from x 48 to 888 and y 288 to 1248. The numbers are the 9:16 ad margins YouTube publishes to advertisers, which are deliberately conservative for organic uploads.</p></div>
         </details>
         <details>
-          <summary>Are these margins the same for normal posts?</summary>
-          <div class="faq-a"><p>The published numbers are for ads. Organic posts use the same interface layers, and the ad margins are the conservative choice, so a video that clears them is safe on both. Interfaces shift between versions, which is why ShortSafe lets you fine-tune each margin.</p></div>
+          <summary>Is the safe zone different for Shorts over 60 seconds?</summary>
+          <div class="faq-a"><p>The frame does not change. A vertical or square video up to three minutes is still a Short, and it carries the same three bands. What changes is that longer Shorts invite scrubbing, and while someone drags the progress bar the chrome shifts slightly, so keep important text inside the middle of the box rather than against its edges.</p></div>
         </details>
         <details>
-          <summary>What size should I export my vertical video at?</summary>
-          <div class="faq-a"><p>Export at 1080×1920 (9:16). For a 1440×2560 master, multiply every margin by 1.333: Shorts becomes 384 top, 896 bottom, 64 left and 256 right. The safe box is a fixed proportion of the frame, so it scales with the video.</p></div>
+          <summary>Why does my text look fine in YouTube Studio but get covered in the app?</summary>
+          <div class="faq-a"><p>Studio shows the frame without the player. The Shorts feed draws the search bar, the handle row, the title, the Subscribe pill and the button column on top of the video, so a layout that is perfectly centred in Studio can be half hidden in the app.</p></div>
         </details>
         <details>
-          <summary>How do I use the exported PNG in CapCut or Premiere?</summary>
-          <div class="faq-a"><p>Download the 1080×1920 PNG, place it on a track above your video, stretch it to fill the frame and keep editing underneath. Delete or hide the guide track before you export the final video, otherwise the guide is burned in.</p></div>
-        </details>
-        <details>
-          <summary>Does ShortSafe upload my video anywhere?</summary>
-          <div class="faq-a"><p>No. Files are opened with the browser's File API and drawn to a local canvas. Nothing is uploaded, nothing is stored on a server, and closing the tab clears the media from memory. Your hook and caption text is saved only in your own browser.</p></div>
-        </details>
-        <details>
-          <summary>Why doesn't Naver Clip have an official spec?</summary>
-          <div class="faq-a"><p>Naver does not publish 9:16 safe-zone margins the way Google and Meta do. ShortSafe uses a conservative guide measured from the Clip player (240 top, 600 bottom, 80 left, 180 right) and you can adjust every margin until it matches what you see on your device.</p></div>
-        </details>
-        <details>
-          <summary>Is ShortSafe really free?</summary>
-          <div class="faq-a"><p>Yes. The tool runs entirely in your browser, so there is no server cost to pass on. Some links to creator tools are affiliate links, which may earn a small commission at no extra cost to you.</p></div>
-        </details>
-        <details>
-          <summary>Can I use ShortSafe for client work?</summary>
-          <div class="faq-a"><p>Yes. Use it on as many videos and client projects as you like. The exported guides are yours to keep, and there is no per-video limit.</p></div>
+          <summary>Where should the Subscribe reminder or end card go?</summary>
+          <div class="faq-a"><p>Above y 1248 and left of x 888. The bottom 672 px is where the Subscribe pill, the sound line and the progress bar live, and the right 192 px is the button column, so an end card placed there is covered on every device. The middle band from about y 700 to y 1150 is the roomiest place for a closing line.</p></div>
         </details>
       </div>
     </section>
